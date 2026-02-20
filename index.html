@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Job Search App</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+<h2>💼 Job Finder Pro</h2>
+</header>
+
+<div class="filters">
+
+<input type="text" id="searchInput" placeholder="Search job title...">
+<input type="text" id="locationInput" placeholder="Location...">
+
+<select id="typeFilter">
+<option value="">All Types</option>
+<option value="Full-time">Full-time</option>
+<option value="Part-time">Part-time</option>
+<option value="Remote">Remote</option>
+</select>
+
+<select id="sortFilter">
+<option value="">Sort By</option>
+<option value="salaryHigh">Salary High → Low</option>
+<option value="salaryLow">Salary Low → High</option>
+<option value="title">Title A → Z</option>
+</select>
+
+<button onclick="applyFilters()">Apply</button>
+
+</div>
+
+<div id="jobsContainer" class="jobs-container"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
